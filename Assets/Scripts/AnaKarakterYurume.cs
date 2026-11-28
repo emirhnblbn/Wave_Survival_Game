@@ -2,7 +2,7 @@ using System.Runtime.CompilerServices;
 using UnityEngine;
 using UnityPipeline.Microsoft.CodeAnalysis.CSharp.Syntax;
 
-public class AnaKarakterYürüme : MonoBehaviour
+public class AnaKarakterYurume : MonoBehaviour
 {
     public float yürümehızı = 5f;
     public bool ölümü { get; private set; }
