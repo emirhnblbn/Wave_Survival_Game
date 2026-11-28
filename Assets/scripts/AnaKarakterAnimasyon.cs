@@ -6,6 +6,8 @@ public class AnaKarakterAnimasyon : MonoBehaviour
     private AnaKarakterYürüme yürüyüş;
     private int vurussayac = 0;
 
+    private int deneme=0;
+
     void Awake()
     {
         anim = GetComponent<Animator>();
