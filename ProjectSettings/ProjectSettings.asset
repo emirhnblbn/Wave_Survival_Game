@@ -4,7 +4,7 @@
 PlayerSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 30
-  productGUID: 6425dc871a19fe547989cf9380d1a62f
+  productGUID: d3d9178420850324d882ecfafec1de69
   AndroidProfiler: 0
   AndroidFilterTouchesWhenObscured: 0
   AndroidEnableSustainedPerformanceMode: 0
@@ -13,7 +13,7 @@ PlayerSettings:
   useOnDemandResources: 0
   accelerometerFrequency: 60
   companyName: DefaultCompany
-  productName: Wave_Survival
+  productName: Wave Survivors
   defaultCursor: {fileID: 0}
   cursorHotspot: {x: 0, y: 0}
   m_SplashScreenBackgroundColor: {r: 0.13725491, g: 0.12156863, b: 0.1254902, a: 1}
@@ -613,14 +613,14 @@ PlayerSettings:
   editorAssembliesCompatibilityLevel: 1
   m_RenderingPath: 1
   m_MobileRenderingPath: 1
-  metroPackageName: Wave_Survival
+  metroPackageName: Wave Survivors
   metroPackageVersion: 
   metroCertificatePath: 
   metroCertificatePassword: 
   metroCertificateSubject: 
   metroCertificateIssuer: 
   metroCertificateNotAfter: 0000000000000000
-  metroApplicationDescription: Wave_Survival
+  metroApplicationDescription: Wave Survivors
   wsaImages: {}
   metroTileShortName: 
   metroTileShowName: 0
@@ -688,14 +688,14 @@ PlayerSettings:
   qnxGraphicConfPath: 
   apiCompatibilityLevel: 6
   captureStartupLogs: {}
-  activeInputHandler: 1
+  activeInputHandler: 2
   windowsGamepadBackendHint: 0
   enableDirectStorage: 0
-  cloudProjectId: 71195201-7b50-4a29-9a70-dbada9caa1e8
+  cloudProjectId: aeee366b-864b-4afd-88e6-f5819c164ba7
   framebufferDepthMemorylessMode: 0
   qualitySettingsNames: []
-  projectName: Wave_Survival
-  organizationId: emirhnblbn2006
+  projectName: Wave Survivors
+  organizationId: kenanonay0-gmail-com
   cloudEnabled: 0
   legacyClampBlendShapeWeights: 0
   hmiLoadingImage: {fileID: 0}
