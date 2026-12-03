@@ -3,8 +3,14 @@ using UnityEngine;
 
 public class DalgaYoneticisi : MonoBehaviour
 {
-    [Header("Düşman")]
+    [Header("Düşmanlar")]
     public GameObject dusmanPrefab;
+    public GameObject zirhliDusmanPrefab;
+
+    [Header("Zırhlı Düşman Ayarları")]
+    public int zirhliBaslangicDalgasi = 3;         // Kaçıncı dalgadan itibaren çıksın
+    [Range(0f, 1f)]
+    public float zirhliCikmaIhtimali = 0.25f;      // 0.25 = %25 ihtimalle zırhlı doğar
 
     [Header("Dalga Ayarları")]
     public float dalgaSuresi = 15f;          // Bir dalganın süresi (saniye)
@@ -70,7 +76,14 @@ public class DalgaYoneticisi : MonoBehaviour
     void DusmanDogur()
     {
         Vector3 konum = EkranDisiNokta();
-        GameObject dusman = Instantiate(dusmanPrefab, konum, Quaternion.identity, transform);
+
+        GameObject secilenPrefab = dusmanPrefab;
+        if (zirhliDusmanPrefab != null && mevcutDalga >= zirhliBaslangicDalgasi && Random.value < zirhliCikmaIhtimali)
+        {
+            secilenPrefab = zirhliDusmanPrefab;
+        }
+
+        GameObject dusman = Instantiate(secilenPrefab, konum, Quaternion.identity, transform);
 
         DusmanHareket hareket = dusman.GetComponent<DusmanHareket>();
         if (hareket != null)
