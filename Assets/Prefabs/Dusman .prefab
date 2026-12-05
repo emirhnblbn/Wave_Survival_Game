@@ -10,6 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 8457706363407659781}
   - component: {fileID: 7436332414076307641}
+  - component: {fileID: 7436332414076307642}
   m_Layer: 0
   m_Name: 'Dusman '
   m_TagString: Untagged
@@ -47,6 +48,27 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DusmanHareket
   hiz: 2
   saldiriMesafesi: 0.5
+  saldiriHasari: 10
+  saldiriSuresi: 1
+--- !u!114 &7436332414076307642
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4248590800646566208}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1a2b3c4d5e64789a0b1c2d3e4f50001, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CanSistemi
+  maxCan: 100
+  mevcutCan: 100
+  canBariGoster: 1
+  barYukseklik: 1.4
+  barGenislik: 58
+  barKalinlik: 7
+  barRengi: {r: 0.9, g: 0.2, b: 0.2, a: 0.95}
 --- !u!1001 &3696260499705612803
 PrefabInstance:
   m_ObjectHideFlags: 0

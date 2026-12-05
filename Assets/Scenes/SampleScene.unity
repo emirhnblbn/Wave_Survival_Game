@@ -1063,6 +1063,7 @@ GameObject:
   - component: {fileID: 1985947728}
   - component: {fileID: 1985947730}
   - component: {fileID: 1985947731}
+  - component: {fileID: 1985947732}
   m_Layer: 0
   m_Name: Knight
   m_TagString: Player
@@ -1278,6 +1279,25 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4291ce1f55976b3438a31f21c3a59e57, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Animasyon
+--- !u!114 &1985947732
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1985947722}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1a2b3c4d5e64789a0b1c2d3e4f50001, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CanSistemi
+  maxCan: 100
+  mevcutCan: 100
+  canBariGoster: 1
+  barYukseklik: 1.85
+  barGenislik: 64
+  barKalinlik: 8
+  barRengi: {r: 0.15, g: 0.85, b: 0.25, a: 0.95}
 --- !u!1 &1900000001
 GameObject:
   m_ObjectHideFlags: 0
