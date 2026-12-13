@@ -2,9 +2,15 @@ using UnityEngine;
 
 public class AnaKarakterAnimasyon : MonoBehaviour
 {
+    [Header("Saldırı Ayarları")]
+    public float saldiriHasari = 25f;
+    public float saldiriMenzili = 2.0f;
+    public float saldiriBeklemeSuresi = 0.25f;
+
     private Animator anim;
     private AnaKarakterYürüme yürüyüş;
     private int vurussayac = 0;
+    private float sonrakiSaldiriZamani = 0f;
 
     private int deneme=0;
 
@@ -35,13 +41,27 @@ public class AnaKarakterAnimasyon : MonoBehaviour
 
     public void TriggerAttack()
     {
-        if (yürüyüş.ölümü) return;
+        if (yürüyüş.ölümü || Time.time < sonrakiSaldiriZamani) return;
+
+        sonrakiSaldiriZamani = Time.time + saldiriBeklemeSuresi;
 
         if (vurussayac == 0) anim.SetTrigger("Attack1");
         else if (vurussayac == 1) anim.SetTrigger("Attack2");
         else anim.SetTrigger("Attack3");
 
         vurussayac = (vurussayac + 1) % 3;
+
+        // Menzildeki düşmanlara hasar ver
+        for (int i = CanSistemi.TumCanlilar.Count - 1; i >= 0; i--)
+        {
+            CanSistemi hedefCan = CanSistemi.TumCanlilar[i];
+            if (hedefCan == null || hedefCan.gameObject == gameObject || hedefCan.olduMu) continue;
+
+            if (Vector2.Distance(transform.position, hedefCan.transform.position) <= saldiriMenzili)
+            {
+                hedefCan.HasarAl(saldiriHasari);
+            }
+        }
     }
 
     public void TriggerDie()
