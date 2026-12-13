@@ -1,4 +1,4 @@
-﻿%YAML 1.1
+%YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
 --- !u!29 &1
 OcclusionCullingSettings:
@@ -130,7 +130,7 @@ GameObject:
   - component: {fileID: 125716870}
   - component: {fileID: 125716871}
   - component: {fileID: 125716872}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: RightWall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -146,8 +146,8 @@ Transform:
   m_GameObject: {fileID: 125716869}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 8.0215, y: 0.1479, z: 0}
-  m_LocalScale: {x: 0.137, y: 9.82717, z: 1}
+  m_LocalPosition: {x: 8.1194, y: 0.1479, z: 0}
+  m_LocalScale: {x: 0.083576165, y: 9.82717, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1250358884}
@@ -202,7 +202,7 @@ SpriteRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 0}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -269,7 +269,7 @@ GameObject:
   - component: {fileID: 143202745}
   - component: {fileID: 143202746}
   - component: {fileID: 143202747}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: LeftWall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -285,8 +285,8 @@ Transform:
   m_GameObject: {fileID: 143202744}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -9.5033, y: 0.13, z: 0}
-  m_LocalScale: {x: 0.112335704, y: 9.80473, z: 1}
+  m_LocalPosition: {x: -9.5881, y: 0.13, z: 0}
+  m_LocalScale: {x: 0.07319396, y: 9.80473, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1250358884}
@@ -341,7 +341,7 @@ SpriteRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 0}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -408,7 +408,7 @@ GameObject:
   - component: {fileID: 384459773}
   - component: {fileID: 384459774}
   - component: {fileID: 384459775}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: BotWall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -424,8 +424,8 @@ Transform:
   m_GameObject: {fileID: 384459772}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.72, y: -4.7154, z: 0}
-  m_LocalScale: {x: 17.672844, y: 0.1333174, z: 1}
+  m_LocalPosition: {x: -0.7771, y: -4.8226, z: 0}
+  m_LocalScale: {x: 17.786142, y: 0.090437606, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1250358884}
@@ -480,7 +480,7 @@ SpriteRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 0}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -879,7 +879,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -1682626753
-  m_SortingLayer: 1
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -4834274581695671094, guid: 013e93c9287900143b0712a839c72bbe, type: 3}
@@ -919,7 +919,7 @@ GameObject:
   - component: {fileID: 1805826733}
   - component: {fileID: 1805826734}
   - component: {fileID: 1805826735}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: TopWall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -935,8 +935,8 @@ Transform:
   m_GameObject: {fileID: 1805826732}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.7084, y: 4.9839, z: 0}
-  m_LocalScale: {x: 17.737518, y: 0.14031477, z: 1}
+  m_LocalPosition: {x: -0.7084, y: 5.0883, z: 0}
+  m_LocalScale: {x: 17.737518, y: 0.06203412, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1250358884}
@@ -991,7 +991,7 @@ SpriteRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 0}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -1047,6 +1047,62 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
+--- !u!1 &1900000001
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1900000002}
+  - component: {fileID: 1900000003}
+  m_Layer: 0
+  m_Name: DalgaYoneticisi
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1900000002
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1900000001}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1900000003
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1900000001}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ccc92a0f7990b4f49a258b78591a2d63, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DalgaYoneticisi
+  dusmanPrefab: {fileID: 4248590800646566208, guid: da41bb4d614b01d49935c16c9d788be5, type: 3}
+  zirhliDusmanPrefab: {fileID: 4248590800646566208, guid: 838ce3e5f1d17194ea47bff9214bef04, type: 3}
+  zirhliBaslangicDalgasi: 3
+  zirhliCikmaIhtimali: 0.25
+  dalgaSuresi: 15
+  baslangicDusmanSayisi: 3
+  dalgaBasinaArtis: 2
+  zorlukArtisi: 0.1
+  maxAktifDusman: 30
+  ekranDisiMesafe: 2
+  mevcutDalga: 0
+  zorlukCarpani: 1
 --- !u!1 &1985947722
 GameObject:
   m_ObjectHideFlags: 0
@@ -1139,7 +1195,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1338081815
-  m_SortingLayer: 2
+  m_SortingLayer: 1
   m_SortingOrder: 1
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: ae297123f091bbf4e8f1835eb98fb293, type: 3}
@@ -1279,6 +1335,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4291ce1f55976b3438a31f21c3a59e57, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Animasyon
+  saldiriHasari: 25
+  saldiriMenzili: 2
+  saldiriBeklemeSuresi: 0.25
 --- !u!114 &1985947732
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1298,59 +1357,6 @@ MonoBehaviour:
   barGenislik: 64
   barKalinlik: 8
   barRengi: {r: 0.15, g: 0.85, b: 0.25, a: 0.95}
---- !u!1 &1900000001
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1900000002}
-  - component: {fileID: 1900000003}
-  m_Layer: 0
-  m_Name: DalgaYoneticisi
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1900000002
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1900000001}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1900000003
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1900000001}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ccc92a0f7990b4f49a258b78591a2d63, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DalgaYoneticisi
-  dusmanPrefab: {fileID: 4248590800646566208, guid: da41bb4d614b01d49935c16c9d788be5, type: 3}
-  dalgaSuresi: 15
-  baslangicDusmanSayisi: 3
-  dalgaBasinaArtis: 2
-  zorlukArtisi: 0.1
-  maxAktifDusman: 30
-  ekranDisiMesafe: 2
-  mevcutDalga: 0
-  zorlukCarpani: 1
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
