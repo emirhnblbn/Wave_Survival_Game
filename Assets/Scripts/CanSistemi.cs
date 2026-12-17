@@ -119,7 +119,7 @@ public class CanSistemi : MonoBehaviour
 
     private void OnGUI()
     {
-        if (!canBariGoster || olduMu || Camera.main == null) return;
+        if (!canBariGoster || olduMu || Time.timeScale == 0f || Camera.main == null) return;
 
         if (beyazDoku == null)
         {

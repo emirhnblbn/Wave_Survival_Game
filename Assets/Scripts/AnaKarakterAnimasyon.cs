@@ -23,7 +23,7 @@ public class AnaKarakterAnimasyon : MonoBehaviour
     void Update()
     {
       
-        if (yürüyüş.ölümü) return;
+        if (yürüyüş.ölümü || Time.timeScale == 0f) return;
 
         Vector2 input = yürüyüş.hareketgirdisi;
         anim.SetBool("isWalking", input.sqrMagnitude > 0f);
