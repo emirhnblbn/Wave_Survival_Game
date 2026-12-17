@@ -20,6 +20,14 @@ public class DalgaYoneticisi : MonoBehaviour
     public int maxAktifDusman = 30;          // Sahnedeki en fazla düşman (performans için)
     public float ekranDisiMesafe = 2f;       // Ekran kenarından ne kadar dışarıda doğsunlar
 
+    [Header("Harita Sınırı")]
+    public bool haritaSiniriKullan = true;
+    public bool otomatikSinirBul = true;
+    public string arkaplanObjesiAdi = "GameBackground";
+    public float kenarPayi = 0.8f;
+    public Vector2 haritaMin = new Vector2(-20f, -12f);
+    public Vector2 haritaMax = new Vector2(20f, 12f);
+
     [Header("Durum (sadece izlemek için)")]
     public int mevcutDalga = 0;
     public float zorlukCarpani = 1f;
@@ -29,6 +37,20 @@ public class DalgaYoneticisi : MonoBehaviour
     void Start()
     {
         kamera = Camera.main;
+
+        if (haritaSiniriKullan && otomatikSinirBul)
+        {
+            GameObject arkaplan = GameObject.Find(arkaplanObjesiAdi);
+            if (arkaplan != null)
+            {
+                SpriteRenderer sr = arkaplan.GetComponent<SpriteRenderer>();
+                if (sr != null)
+                {
+                    haritaMin = (Vector2)sr.bounds.min + Vector2.one * kenarPayi;
+                    haritaMax = (Vector2)sr.bounds.max - Vector2.one * kenarPayi;
+                }
+            }
+        }
 
         if (dusmanPrefab == null)
         {
@@ -122,6 +144,15 @@ public class DalgaYoneticisi : MonoBehaviour
                 break;
         }
 
-        return new Vector3(merkez.x + x, merkez.y + y, 0f);
+        float sonX = merkez.x + x;
+        float sonY = merkez.y + y;
+
+        if (haritaSiniriKullan)
+        {
+            sonX = Mathf.Clamp(sonX, haritaMin.x, haritaMax.x);
+            sonY = Mathf.Clamp(sonY, haritaMin.y, haritaMax.y);
+        }
+
+        return new Vector3(sonX, sonY, 0f);
     }
 }

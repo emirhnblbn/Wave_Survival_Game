@@ -20,6 +20,7 @@ public class CanSistemi : MonoBehaviour
 
     private SpriteRenderer[] spriteRenderers;
     private Coroutine hasarEfektCoroutine;
+    private DusmanHareket dusmanHareket;
     private static Texture2D beyazDoku;
 
     private void OnEnable()
@@ -45,6 +46,7 @@ public class CanSistemi : MonoBehaviour
         mevcutCan = maxCan;
         olduMu = false;
         spriteRenderers = GetComponentsInChildren<SpriteRenderer>(true);
+        dusmanHareket = GetComponent<DusmanHareket>();
     }
 
     public void HasarAl(float hasar)
@@ -66,6 +68,10 @@ public class CanSistemi : MonoBehaviour
         {
             Ol();
         }
+        else if (dusmanHareket != null)
+        {
+            dusmanHareket.HasarAldi();
+        }
     }
 
     private void Ol()
@@ -81,7 +87,14 @@ public class CanSistemi : MonoBehaviour
             return;
         }
 
-        // Düşman (zombi) ise dead animation olmadığı için sahneden yok et
+        // Düşman ise ölme animasyonunu oynat ve sonra yok et
+        DusmanHareket dusman = GetComponent<DusmanHareket>();
+        if (dusman != null)
+        {
+            dusman.Ol();
+            return;
+        }
+
         Destroy(gameObject);
     }
 

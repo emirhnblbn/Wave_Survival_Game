@@ -10,13 +10,21 @@ public class DusmanHareket : MonoBehaviour
     public float saldiriHasari = 10f;
     public float saldiriSuresi = 1f;
 
+    [Header("Hit Ayarları")]
+    public float hitDurmaSuresi = 0.25f;
+
+    [Header("Ölüm Ayarları")]
+    public float olumYokOlmaSuresi = 0.4f;
+
     private Transform hedef;
     private CanSistemi hedefCan;
     private Animator animator;
     private Rigidbody2D rb;
     private Vector3 baslangicOlcek;
     private bool saldiriyor = false;
+    private bool oldu = false;
     private float sonrakiSaldiriZamani = 0f;
+    private float hitBitisZamani = 0f;
 
     void Start()
     {
@@ -43,7 +51,13 @@ public class DusmanHareket : MonoBehaviour
 
     void Update()
     {
-        if (hedef == null) return;
+        if (oldu || hedef == null) return;
+
+        if (Time.time < hitBitisZamani)
+        {
+            if (rb != null) rb.linearVelocity = Vector2.zero;
+            return;
+        }
 
         if (hedefCan != null && hedefCan.olduMu)
         {
@@ -95,5 +109,40 @@ public class DusmanHareket : MonoBehaviour
             Mathf.Abs(baslangicOlcek.x) * yon,
             baslangicOlcek.y,
             baslangicOlcek.z);
+    }
+
+    public void HasarAldi()
+    {
+        if (oldu) return;
+        hitBitisZamani = Time.time + hitDurmaSuresi;
+        if (rb != null) rb.linearVelocity = Vector2.zero;
+        if (animator != null) animator.SetTrigger("Hit");
+    }
+
+    public void Ol()
+    {
+        if (oldu) return;
+        oldu = true;
+        saldiriyor = false;
+
+        if (rb != null)
+        {
+            rb.linearVelocity = Vector2.zero;
+            rb.simulated = false;
+        }
+
+        Collider2D[] colliders = GetComponentsInChildren<Collider2D>();
+        for (int i = 0; i < colliders.Length; i++)
+        {
+            colliders[i].enabled = false;
+        }
+
+        if (animator != null)
+        {
+            animator.SetBool("Saldiriyor", false);
+            animator.SetTrigger("Oldu");
+        }
+
+        Destroy(gameObject, olumYokOlmaSuresi);
     }
 }
